@@ -1,7 +1,11 @@
-/* Google Fonts is loaded via <link> tags in each page's <head>, not @import here —
-   @import is render-blocking and serial (fetch this file, THEN discover and fetch
-   the font CSS, THEN the font files); <link> lets the browser discover and fetch
-   it in parallel with this stylesheet instead. */
+/* Fonts self-hosted from ./fonts (originally Newsreader + Public Sans from Google Fonts).
+   Self-hosting removes the fonts.googleapis.com/fonts.gstatic.com round trips entirely —
+   no separate DNS lookup + TLS handshake to a third-party host on every page load. */
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:400;font-display:swap;src:url('fonts/Newsreader-400i.woff2') format('woff2')}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/Newsreader-400.woff2') format('woff2')}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/Newsreader-600.woff2') format('woff2')}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/Public-Sans-400.woff2') format('woff2')}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/Public-Sans-600.woff2') format('woff2')}
 
 :root{
   /* colors */
@@ -197,6 +201,12 @@ footer a:not(.btn-wrap):hover{
 
 .side-rule{border-left:1px solid var(--color-border);padding-left:24px;align-self:stretch}
 
+/* Hero portrait (About page): capped size so a tall photo next to a short heading
+   doesn't force a huge empty gap in the heading column via grid row-height matching.
+   Reset to full-width on mobile, where columns stack instead of sitting side by side. */
+.hero-portrait-wrap{display:flex;justify-content:flex-end}
+.hero-portrait{max-width:320px}
+
 /* ---- Responsive grid utilities ----
    Replace inline grid-column declarations so layout can be overridden per breakpoint. */
 .col-1-12{grid-column:1 / span 12}
@@ -227,6 +237,8 @@ footer a:not(.btn-wrap):hover{
   }
   .grid{row-gap:32px}
   .side-rule{border-left:none;border-top:1px solid var(--color-border);padding-left:0;padding-top:20px;margin-top:4px}
+  .hero-portrait-wrap{display:block}
+  .hero-portrait{max-width:none}
 }
 
 @media (max-width:600px){
