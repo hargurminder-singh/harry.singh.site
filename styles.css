@@ -1,4 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;600&display=swap');
+/* Google Fonts is loaded via <link> tags in each page's <head>, not @import here —
+   @import is render-blocking and serial (fetch this file, THEN discover and fetch
+   the font CSS, THEN the font files); <link> lets the browser discover and fetch
+   it in parallel with this stylesheet instead. */
 
 :root{
   /* colors */
