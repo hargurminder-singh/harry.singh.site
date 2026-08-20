@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Harry Singh — consultant working across sales, marketing and data, currently at Friday Solved.">
+<title>Harry Singh</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23481D24'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23F9EFE9' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div>
+<header class="site-header fade">
+  <a href="index.html" style="font-family:var(--font-serif);font-weight:600;font-size:20px;text-decoration:none;color:inherit;letter-spacing:-0.01em">Harry Singh</a>
+  <nav class="site-nav">
+    <a href="about.html" class="navlink">About</a>
+    <a href="work.html" class="navlink">Work</a>
+    <a href="projects.html" class="navlink">Projects</a>
+    <a href="services.html" class="navlink">Services</a>
+    <a href="#contact" class="navlink">Contact</a>
+  </nav>
+</header>
+
+<section class="grid fade" style="padding:104px 48px 88px;animation-delay:80ms">
+  <div class="col-1-8">
+    <div class="eyebrow">Consultant</div>
+    <h1 style="margin:20px 0 0;font-family:var(--font-serif);font-weight:600;font-size:clamp(48px, 9vw, 120px);line-height:1.02;letter-spacing:-0.03em">Harry Singh</h1>
+    <p style="margin:28px 0 0;max-width:100%;font-size:20px;line-height:1.65;opacity:0.85">Consultant working across sales, marketing and data &mdash; currently at Friday Solved. This site is the CV, the projects, and the rest of it, in one place.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:36px">
+      <a href="projects.html" class="btn-wrap"><span class="btn btn-primary">View projects</span></a>
+      <a href="#contact" class="btn-wrap"><span class="btn btn-secondary">Get in touch</span></a>
+    </div>
+  </div>
+  <div class="col-9-4 side-rule" style="display:flex;flex-direction:column;justify-content:flex-end;gap:10px;font-size:14px;opacity:0.7">
+    <div>Consultant, since 2025</div>
+    <div>London, UK</div>
+    <div>Sales, marketing &amp; data</div>
+  </div>
+</section>
+
+<section class="sec fade" id="now" style="border-top:1px solid var(--color-border);padding-top:56px;animation-delay:160ms">
+  <div class="eyebrow">Now</div>
+  <div class="grid" style="margin-top:24px">
+    <div class="col-1-5" style="padding-right:24px">
+      <div style="font-family:var(--font-serif);font-size:24px;font-weight:600;line-height:1.35">Working on demand generation at Friday Solved, and tutoring for 11+, GCSEs and A-Levels. Constantly building.</div>
+    </div>
+    <div class="col-6-3 side-rule" style="font-size:14px;line-height:2.1">
+      <div><a href="http://www.linkedin.com/in/hargurminder-singh" target="_blank" rel="noopener">LinkedIn &#8599;</a></div>
+      <div><a href="mailto:harry.singh.rx@gmail.com">Email &#8599;</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec fade" id="contact" style="border-top:1px solid var(--color-border);padding-top:56px;animation-delay:240ms">
+  <div class="eyebrow">Contact</div>
+  <form class="grid" id="contact-form" style="margin-top:24px">
+    <div class="col-1-6">
+      <div class="field">
+        <label for="hs-name">Name</label>
+        <input id="hs-name" name="name" type="text" placeholder="Your name" autocomplete="name">
+      </div>
+    </div>
+    <div class="col-7-6">
+      <div class="field">
+        <label for="hs-email">Email</label>
+        <input id="hs-email" name="email" type="email" placeholder="you@company.com" autocomplete="email">
+      </div>
+    </div>
+    <div class="col-1-12" style="margin-top:16px">
+      <div class="field">
+        <label for="hs-message">Message</label>
+        <input id="hs-message" name="message" type="text" placeholder="What are you working on?">
+      </div>
+    </div>
+    <!-- Honeypot: hidden from real visitors via CSS + tabindex/autocomplete, but bots that
+         fill in every field will trip it. The backend silently ignores submissions where this is non-empty. -->
+    <div style="position:absolute;left:-9999px" aria-hidden="true">
+      <label for="hs-company">Company</label>
+      <input id="hs-company" name="company" type="text" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="col-1-12" style="margin-top:8px">
+      <button type="submit" class="btn btn-primary" style="appearance:none;font:inherit">Send message</button>
+      <div id="contact-status" role="status" style="margin-top:12px;font-size:13px;opacity:0.6">Sends straight to my inbox &mdash; falls back to opening your email app if that doesn't work.</div>
+    </div>
+  </form>
+</section>
+
+<footer class="fade" style="padding:40px 48px;border-top:1px solid var(--color-border);display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;font-size:13px;opacity:0.6;animation-delay:320ms">
+  <div>Harry Singh, &copy; 2026</div>
+  <div style="display:flex;gap:28px">
+    <a href="http://www.linkedin.com/in/hargurminder-singh" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:harry.singh.rx@gmail.com">Email</a>
+  </div>
+</footer>
+</div>
+
+<script>
+(function () {
+  // Set by backend/README.md step 6, after deploying the Cloudflare Worker.
+  // Until then this stays a placeholder and the form falls back to mailto.
+  var CONTACT_ENDPOINT = "REPLACE_WITH_WORKER_URL";
+
+  var form = document.getElementById('contact-form');
+  var statusEl = document.getElementById('contact-status');
+  var defaultStatus = statusEl.textContent;
+
+  function buildMailto(name, email, message) {
+    var subject = 'Message from your site' + (name ? ' — ' + name : '');
+    var bodyLines = [];
+    if (name) bodyLines.push('Name: ' + name);
+    if (email) bodyLines.push('Email: ' + email);
+    bodyLines.push('');
+    bodyLines.push(message || '(no message entered)');
+    return 'mailto:harry.singh.rx@gmail.com'
+      + '?subject=' + encodeURIComponent(subject)
+      + '&body=' + encodeURIComponent(bodyLines.join('\n'));
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('hs-name').value.trim();
+    var email = document.getElementById('hs-email').value.trim();
+    var message = document.getElementById('hs-message').value.trim();
+    var company = document.getElementById('hs-company').value.trim();
+    var mailto = buildMailto(name, email, message);
+
+    if (!CONTACT_ENDPOINT || CONTACT_ENDPOINT.indexOf('REPLACE_WITH') === 0) {
+      window.location.href = mailto;
+      return;
+    }
+
+    statusEl.textContent = 'Sending…';
+
+    fetch(CONTACT_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name: name, email: email, message: message, company: company })
+    })
+      .then(function (res) {
+        return res.json().catch(function () { return {}; }).then(function (data) {
+          return { httpOk: res.ok, data: data };
+        });
+      })
+      .then(function (result) {
+        if (result.httpOk && result.data && result.data.ok) {
+          form.reset();
+          statusEl.textContent = "Thanks — that's on its way, I'll get back to you soon.";
+        } else {
+          throw new Error((result.data && result.data.error) || 'Request failed');
+        }
+      })
+      .catch(function () {
+        statusEl.textContent = "Couldn't send that automatically — opening your email app instead.";
+        window.location.href = mailto;
+      });
+  });
+})();
+</script>
+
+</body>
+</html>
