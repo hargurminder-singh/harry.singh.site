@@ -50,7 +50,7 @@ a{color:var(--color-primary);transition:color 150ms ease}
 a:hover{color:var(--color-primary-hover)}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--color-primary);outline-offset:2px}
 
-.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:start}
 .sec{padding:0 48px 80px}
 
 .site-header{display:flex;justify-content:space-between;align-items:center;padding:28px 48px;border-bottom:1px solid var(--color-border)}
@@ -192,7 +192,7 @@ footer a:not(.btn-wrap):hover{
 .lightbox .cap{color:var(--color-surface);margin-top:20px;font-size:14px;line-height:1.6;max-width:60ch;text-align:center}
 .lightbox .close{position:fixed;top:28px;right:40px;color:var(--color-surface);font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none}
 
-.side-rule{border-left:1px solid var(--color-border);padding-left:24px}
+.side-rule{border-left:1px solid var(--color-border);padding-left:24px;align-self:stretch}
 
 /* ---- Responsive grid utilities ----
    Replace inline grid-column declarations so layout can be overridden per breakpoint. */
